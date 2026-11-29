@@ -1,4 +1,4 @@
-# 🍳 와글와글 키친 (Wagle Wagle Kitchen)
+# 🍳 와글와글 키친 (Waggle Waggle Kitchen)
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
