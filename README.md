@@ -27,6 +27,9 @@
 | 버전 관리 | Git / GitHub |
 | 협업 도구 | Slack / Notion / Google Sheets |
 
+## 📥 게임 다운로드
+
+- [Wagle Wagle Kitchen v1.0.2 다운로드](https://github.com/KimJaeSeongJade/mp15-ToyTeam-05/releases/tag/1.0.2)
 
 ## 🎮 게임 플레이
 
