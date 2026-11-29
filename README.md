@@ -4,8 +4,9 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/adc60270-fe11-43ab-8d9f-f175318dfcde" />
-
+<p align="center">
+  <img width="600" alt="Title" src="https://github.com/user-attachments/assets/adc60270-fe11-43ab-8d9f-f175318dfcde" />
+</p>
 
 와글와글 키친은 Overcooked를 레퍼런스로 제작한 2인 요리 게임입니다.
 컨베이어 벨트에서 재료를 가져와 음식을 조합하고, 주문서에 맞는 요리를 완성하여 점수를 획득합니다.
@@ -20,7 +21,7 @@
 | 레퍼런스 | Overcooked |
 | 개발 기간 | 2026.10.01 ~ 2026.10.11 |
 | 개발 인원 | 4인 |
-| 개발 엔진 | Unity (Unity 2022.3 LTS) |
+| 개발 엔진 | Unity 2022.3 LTS |
 | 개발 언어 | C# |
 | 플랫폼 | PC (Windows) |
 | 버전 관리 | Git / GitHub |
@@ -34,7 +35,9 @@
 두 플레이어가 협력하여 제한 시간 내에 주문서에 맞는
 음식을 완성하고 점수를 획득하는 모드입니다.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/526e6a31-7f03-4e83-85b1-acc3037b6750" />
+<p align="center">
+  <img width="600" alt="협동 모드" src="https://github.com/user-attachments/assets/526e6a31-7f03-4e83-85b1-acc3037b6750" />
+</p>
 
 
 ### 경쟁 모드 (Versus Mode)
@@ -42,8 +45,9 @@
 두 플레이어가 각자 음식을 조합하고 주문을 완료하여,
 제한 시간 내에 더 높은 점수를 획득하는 것을 목표로 합니다.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d778b552-caaa-4ea7-aa79-f53d877c3736" />
-
+<p align="center">
+  <img width="600" alt="경쟁 모드" src="https://github.com/user-attachments/assets/d778b552-caaa-4ea7-aa79-f53d877c3736" />
+</p>
 
 ## ⚙️ 주요 기능
 
